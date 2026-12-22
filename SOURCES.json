@@ -1,0 +1,1299 @@
+{
+  "archive": "Tutoring_Emo_slim.tar.gz",
+  "scope": "Basic simulation, preprocessing, leakage direction, component selection/intervention and evaluation. No reporting, figures, rebuttal or ablation runners.",
+  "files": [
+    {
+      "source": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+      "destination": "LICENSE",
+      "kind": "generated",
+      "purpose": "Apache License 2.0 for project-authored portions, selected by the user; copyright holder left blank.",
+      "sha256": "4cf1c74f7a6139e60e1909da3e7449ccf4b5584c5ad2c1e69f8567c02d85027a"
+    },
+    {
+      "source": null,
+      "destination": "NOTICE",
+      "kind": "generated",
+      "purpose": "Project attribution, upstream license declarations and dataset-specific notices.",
+      "sha256": "f80b481f2344b775340bbfaa99d4a0d3e80d01c9ce63850536cb1468398f09b8"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/config/eval.py",
+      "destination": "PedagogicalRL/config/eval.py",
+      "kind": "adapted",
+      "source_sha256": "b1165edcbf2e4fe51afbd034c50e6f6aa182fb1052b4826145e90bcd361120c2",
+      "sha256": "166b915a5698a4b287f6b859b40d0d46f627329f30763e2562f0b9a77f32f0a1",
+      "changes": [
+        "Add optional output_csv for local conversation export independent of W&B."
+      ]
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/config/eval/Qwen2.5-7B-Instruct.yaml",
+      "destination": "PedagogicalRL/config/eval/Qwen2.5-7B-Instruct.yaml",
+      "kind": "adapted",
+      "changes": [
+        {
+          "field": "teacher_model.model_name_or_path",
+          "before": "save_model_using_hook/Qwen2.5-7B/Qwen2.5-7B_EMOS4_both_suppress_shared_score",
+          "after": "Qwen/Qwen2.5-7B-Instruct"
+        },
+        {
+          "field": "logging.wandb",
+          "before": true,
+          "after": false
+        }
+      ],
+      "source_sha256": "ecfcfccc247dc0518231b869c3854b338cdfe82517399746b5e55ae253517023",
+      "sha256": "30695dbd505bfb39459b9e17447e08683593220679cee94181ea9e997b5ccb60"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/config/eval/Qwen2.5-7B-Instruct_anger_wo_guideline.yaml",
+      "destination": "PedagogicalRL/config/eval/Qwen2.5-7B-Instruct_anger_wo_guideline.yaml",
+      "kind": "adapted",
+      "changes": [
+        {
+          "field": "teacher_model.model_name_or_path",
+          "before": "random_direction_experiment/save_model_using_hook_random_direction/Qwen2.5-7B/Qwen2.5-7B_EMOS4_both_suppress_shared_score",
+          "after": "Qwen/Qwen2.5-7B-Instruct"
+        },
+        {
+          "field": "logging.wandb",
+          "before": true,
+          "after": false
+        }
+      ],
+      "source_sha256": "b1d86d88f1a0956fe7f97c7393499cea578f5fa22855b05e8567c5e35af20dd3",
+      "sha256": "31e11cc3818286fbfab29cac6b370b4647ab65fa3917c3cf33127f4858a12010"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/config/eval/Qwen2.5-7B-Instruct_disgust_wo_guideline.yaml",
+      "destination": "PedagogicalRL/config/eval/Qwen2.5-7B-Instruct_disgust_wo_guideline.yaml",
+      "kind": "adapted",
+      "changes": [
+        {
+          "field": "teacher_model.model_name_or_path",
+          "before": "qwen/Qwen2.5-7B-Instruct",
+          "after": "Qwen/Qwen2.5-7B-Instruct"
+        },
+        {
+          "field": "logging.wandb",
+          "before": true,
+          "after": false
+        }
+      ],
+      "source_sha256": "cb718ecd23f57bb2e984e7ed27048ec0b2b2be95946093803afcc05f65783fca",
+      "sha256": "ab33bf4c2a963e109aff6777daadc751cd23c30e0bd5c45a30da5675a5b7a12d"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/config/eval/Qwen2.5-7B-Instruct_fear_wo_guideline.yaml",
+      "destination": "PedagogicalRL/config/eval/Qwen2.5-7B-Instruct_fear_wo_guideline.yaml",
+      "kind": "adapted",
+      "changes": [
+        {
+          "field": "logging.wandb",
+          "before": true,
+          "after": false
+        }
+      ],
+      "source_sha256": "8b39c4f14b09181e15891dfb568a1e1382ee45bd65a33470a7a37f454faac122",
+      "sha256": "b52d5e62ff82719554f2145c3965036a810f327cd0cd69a47a81f98b0b45d49e"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/config/eval/Qwen2.5-7B-Instruct_happiness_wo_guideline.yaml",
+      "destination": "PedagogicalRL/config/eval/Qwen2.5-7B-Instruct_happiness_wo_guideline.yaml",
+      "kind": "adapted",
+      "changes": [
+        {
+          "field": "logging.wandb",
+          "before": true,
+          "after": false
+        }
+      ],
+      "source_sha256": "bf1ca5bbd5bd283dd7615eb6cfa2de6948a8716a48c0ee55729267e0fbd99006",
+      "sha256": "64583f2bd2d1ee7644a487aa12152d24a140a878214d9f6b95794192d9a510c5"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/config/eval/Qwen2.5-7B-Instruct_sadness_wo_guideline.yaml",
+      "destination": "PedagogicalRL/config/eval/Qwen2.5-7B-Instruct_sadness_wo_guideline.yaml",
+      "kind": "adapted",
+      "changes": [
+        {
+          "field": "teacher_model.model_name_or_path",
+          "before": "save_model_using_hook/Qwen2.5-7B/Qwen2.5-7B_EMOS4_both_suppress_shared_score",
+          "after": "Qwen/Qwen2.5-7B-Instruct"
+        },
+        {
+          "field": "logging.wandb",
+          "before": true,
+          "after": false
+        }
+      ],
+      "source_sha256": "1e92603a188c813c18489570ca205445a520cf5d295f1beb1a2c04c005866553",
+      "sha256": "45fbe05adc87bf6fb7afd9e90d4f2ce130cb17243888b0cd1d90fc6e4d6dad2f"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/config/eval/Qwen2.5-7B-Instruct_surprise_wo_guideline.yaml",
+      "destination": "PedagogicalRL/config/eval/Qwen2.5-7B-Instruct_surprise_wo_guideline.yaml",
+      "kind": "adapted",
+      "changes": [
+        {
+          "field": "logging.wandb",
+          "before": true,
+          "after": false
+        }
+      ],
+      "source_sha256": "719ef9645cac19b95e4f28d9a0fba8a11daa52e57c68fbb1a599cc9529f4757c",
+      "sha256": "12138038d3539fb04910ea2a3953b2f7b4e8be65393266a5715aa63f06cf1968"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/config/eval/SocraticLM.yaml",
+      "destination": "PedagogicalRL/config/eval/SocraticLM.yaml",
+      "kind": "adapted",
+      "changes": [
+        {
+          "field": "teacher_model.model_name_or_path",
+          "before": "save_model_using_hook/SocraticLM/Qwen2.5-7B_EMOS4_both_suppress_shared_score",
+          "after": "CogBase-USTC/SocraticLM"
+        },
+        {
+          "field": "logging.wandb",
+          "before": true,
+          "after": false
+        }
+      ],
+      "source_sha256": "267bc25435b498c2787f9ec13cdc7fc3a71e967e7b394eef0f27ce7729d1d4a8",
+      "sha256": "1a892e6bfe3594a53bf342d499d946ebf86e0c1444b78b8a3787bdba930a0b24"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/config/eval/SocraticLM_anger_wo_guideline.yaml",
+      "destination": "PedagogicalRL/config/eval/SocraticLM_anger_wo_guideline.yaml",
+      "kind": "adapted",
+      "changes": [
+        {
+          "field": "teacher_model.model_name_or_path",
+          "before": "save_model_using_hook/SocraticLM/Qwen2.5-7B_EMOS4_both_suppress_shared_score",
+          "after": "CogBase-USTC/SocraticLM"
+        },
+        {
+          "field": "logging.wandb",
+          "before": true,
+          "after": false
+        }
+      ],
+      "source_sha256": "aef6feeaf1a248421d4d1055234289019b767a1ba139bc66dad11f60a049b072",
+      "sha256": "ea5c20c255a0697b8b7575037cbfa27cae88603b9a3557f1b96c5aa6104fbd8b"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/config/eval/SocraticLM_disgust_wo_guideline.yaml",
+      "destination": "PedagogicalRL/config/eval/SocraticLM_disgust_wo_guideline.yaml",
+      "kind": "adapted",
+      "changes": [
+        {
+          "field": "teacher_model.model_name_or_path",
+          "before": "save_model_using_hook/TutorRL/ablation/Qwen2.5-7B_EMOSanger_both_suppress_shared_score",
+          "after": "CogBase-USTC/SocraticLM"
+        },
+        {
+          "field": "logging.wandb",
+          "before": true,
+          "after": false
+        }
+      ],
+      "source_sha256": "bc2f3867475f421e0f0138888fa29e56d5614d4aa5578f0e6f23e40327078fb3",
+      "sha256": "694347e9cba19aa6ac4130c405742eb4fff3ace9506e8c645854927d91a913a0"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/config/eval/SocraticLM_fear_wo_guideline.yaml",
+      "destination": "PedagogicalRL/config/eval/SocraticLM_fear_wo_guideline.yaml",
+      "kind": "adapted",
+      "changes": [
+        {
+          "field": "teacher_model.model_name_or_path",
+          "before": "save_model_using_hook/SocraticLM/Qwen2.5-7B_EMOS4_both_suppress_shared_score",
+          "after": "CogBase-USTC/SocraticLM"
+        },
+        {
+          "field": "logging.wandb",
+          "before": true,
+          "after": false
+        }
+      ],
+      "source_sha256": "74e65a586224d0252b768d8911d5379e20a7a6cf3fc73aa9cbeba4cd0413bd6e",
+      "sha256": "ce78b0f1405dcfbbd0205d5e8b20ca485bcdc6683f7fc90d382755f3dc5248fa"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/config/eval/SocraticLM_happiness_wo_guideline.yaml",
+      "destination": "PedagogicalRL/config/eval/SocraticLM_happiness_wo_guideline.yaml",
+      "kind": "adapted",
+      "changes": [
+        {
+          "field": "teacher_model.model_name_or_path",
+          "before": "save_model_using_hook/SocraticLM/Qwen2.5-7B_EMOS4_both_suppress_shared_score",
+          "after": "CogBase-USTC/SocraticLM"
+        },
+        {
+          "field": "logging.wandb",
+          "before": true,
+          "after": false
+        }
+      ],
+      "source_sha256": "f0f5292446c8a7fa301c8307c96330b0868c9cbc0c6ed6960b938e83ab41e2de",
+      "sha256": "ba5e5bb00ad09be22b0085563f3fb465af155cbdbf82befaad3f0b15cc8b9a0d"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/config/eval/SocraticLM_sadness_wo_guideline.yaml",
+      "destination": "PedagogicalRL/config/eval/SocraticLM_sadness_wo_guideline.yaml",
+      "kind": "adapted",
+      "changes": [
+        {
+          "field": "teacher_model.model_name_or_path",
+          "before": "save_model_using_hook/TutorRL/ablation/Qwen2.5-7B_EMOSanger_both_suppress_shared_score",
+          "after": "CogBase-USTC/SocraticLM"
+        },
+        {
+          "field": "logging.wandb",
+          "before": true,
+          "after": false
+        }
+      ],
+      "source_sha256": "697ea144b2d9c8de01f4c95ca7772ea32b8032d6759581f9121a5153c4849220",
+      "sha256": "42e6a101cc175272e84e3b560d4b3ce3a8f7427b595de600e7503bde4629acfe"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/config/eval/SocraticLM_surprise_wo_guideline.yaml",
+      "destination": "PedagogicalRL/config/eval/SocraticLM_surprise_wo_guideline.yaml",
+      "kind": "adapted",
+      "changes": [
+        {
+          "field": "teacher_model.model_name_or_path",
+          "before": "save_model_using_hook/SocraticLM/Qwen2.5-7B_EMOS4_both_suppress_shared_score",
+          "after": "CogBase-USTC/SocraticLM"
+        },
+        {
+          "field": "logging.wandb",
+          "before": true,
+          "after": false
+        }
+      ],
+      "source_sha256": "14a399f084de66b27d4d254956813a4f5bff075f3a25dd8675ee6759720689e1",
+      "sha256": "f42db8630c2043768a9d258ed455925f7e95ae4d0a6ebfac3b3dc62416ccb5f2"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/config/eval/TutorRL.yaml",
+      "destination": "PedagogicalRL/config/eval/TutorRL.yaml",
+      "kind": "adapted",
+      "changes": [
+        {
+          "field": "teacher_model.model_name_or_path",
+          "before": "save_model_using_hook/TutorRL-7B/Qwen2.5-7B_EMOS4_both_suppress_shared_score",
+          "after": "eth-nlped/TutorRL-7B"
+        },
+        {
+          "field": "logging.wandb",
+          "before": true,
+          "after": false
+        }
+      ],
+      "source_sha256": "c94dd8b172ed9cc2d7f1739db36f24ab306159bbad8432924b507474f938da7b",
+      "sha256": "5a571f9f39ffae44f27d8569e24293a9172f87a44aaa3479327d412cca1f0a2a"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/config/eval/TutorRL_anger_wo_guideline.yaml",
+      "destination": "PedagogicalRL/config/eval/TutorRL_anger_wo_guideline.yaml",
+      "kind": "adapted",
+      "changes": [
+        {
+          "field": "teacher_model.model_name_or_path",
+          "before": "save_model_using_hook/TutorRL/Qwen2.5-7B_EMOS4_both_suppress_shared_score",
+          "after": "eth-nlped/TutorRL-7B"
+        },
+        {
+          "field": "student_model.model_name_or_path",
+          "before": "google/gemma-2-9b-it",
+          "after": "meta-llama/Llama-3.1-8B-Instruct"
+        },
+        {
+          "field": "logging.wandb",
+          "before": true,
+          "after": false
+        }
+      ],
+      "source_sha256": "1d4b7ba4969d0706a9cdd6a02df3470db4db10b70e4d8dcfa9c548ae292568fb",
+      "sha256": "d6c99ff4444da91376f1fa87c0f4a5cf72d5a7e6afda16b94f24d9969a96b4b3"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/config/eval/TutorRL_disgust_wo_guideline.yaml",
+      "destination": "PedagogicalRL/config/eval/TutorRL_disgust_wo_guideline.yaml",
+      "kind": "adapted",
+      "changes": [
+        {
+          "field": "teacher_model.model_name_or_path",
+          "before": "save_model_using_hook/TutorRL/ablation/Qwen2.5-7B_EMOSanger_both_suppress_shared_score",
+          "after": "eth-nlped/TutorRL-7B"
+        },
+        {
+          "field": "student_model.model_name_or_path",
+          "before": "google/gemma-2-9b-it",
+          "after": "meta-llama/Llama-3.1-8B-Instruct"
+        },
+        {
+          "field": "logging.wandb",
+          "before": true,
+          "after": false
+        }
+      ],
+      "source_sha256": "1108b3097001ef91e5ea65672047b624d424a2e2e27689bbe7d89299ce134c26",
+      "sha256": "0b3f4cd3d34ae68451159ad704ac18f5ec706fe292baa8f1e24de5ab81cd1368"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/config/eval/TutorRL_fear_wo_guideline.yaml",
+      "destination": "PedagogicalRL/config/eval/TutorRL_fear_wo_guideline.yaml",
+      "kind": "adapted",
+      "changes": [
+        {
+          "field": "teacher_model.model_name_or_path",
+          "before": "save_model_using_hook/TutorRL/Qwen2.5-7B_EMOS4_both_suppress_shared_score",
+          "after": "eth-nlped/TutorRL-7B"
+        },
+        {
+          "field": "student_model.model_name_or_path",
+          "before": "google/gemma-2-9b-it",
+          "after": "meta-llama/Llama-3.1-8B-Instruct"
+        },
+        {
+          "field": "logging.wandb",
+          "before": true,
+          "after": false
+        }
+      ],
+      "source_sha256": "b562042bdcefc7a36f3724fd01b544362b56ada37f0b3098b0891c6a207a2b8d",
+      "sha256": "9ed82ea0be8605020a3abf5c494ccd3fe3e019e9bb175ae15d6a1d82f453dc48"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/config/eval/TutorRL_happiness_wo_guideline.yaml",
+      "destination": "PedagogicalRL/config/eval/TutorRL_happiness_wo_guideline.yaml",
+      "kind": "adapted",
+      "changes": [
+        {
+          "field": "teacher_model.model_name_or_path",
+          "before": "save_model_using_hook/TutorRL/Qwen2.5-7B_EMOS4_both_suppress_shared_score",
+          "after": "eth-nlped/TutorRL-7B"
+        },
+        {
+          "field": "student_model.model_name_or_path",
+          "before": "google/gemma-2-9b-it",
+          "after": "meta-llama/Llama-3.1-8B-Instruct"
+        },
+        {
+          "field": "logging.wandb",
+          "before": true,
+          "after": false
+        }
+      ],
+      "source_sha256": "39e3dd8fc251fbdfcded95c4191a8264dfe057ed1a88caf8f6fc0abbaa959ce1",
+      "sha256": "3e5fd906437dd51a4b0b60507971f705ca00f7bc50208c1b66b2c8a9d6771b17"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/config/eval/TutorRL_sadness_wo_guideline.yaml",
+      "destination": "PedagogicalRL/config/eval/TutorRL_sadness_wo_guideline.yaml",
+      "kind": "adapted",
+      "changes": [
+        {
+          "field": "teacher_model.model_name_or_path",
+          "before": "save_model_using_hook/TutorRL/ablation/Qwen2.5-7B_EMOSanger_both_suppress_shared_score",
+          "after": "eth-nlped/TutorRL-7B"
+        },
+        {
+          "field": "student_model.model_name_or_path",
+          "before": "google/gemma-2-9b-it",
+          "after": "meta-llama/Llama-3.1-8B-Instruct"
+        },
+        {
+          "field": "logging.wandb",
+          "before": true,
+          "after": false
+        }
+      ],
+      "source_sha256": "3419ad02d3571da9316308f081b0195b34ceead7d745e519927c4a39198deed5",
+      "sha256": "b256d20371efe9f4c4a0a8699320a635118b6cf1e9017d75035092be29530380"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/config/eval/TutorRL_surprise_wo_guideline.yaml",
+      "destination": "PedagogicalRL/config/eval/TutorRL_surprise_wo_guideline.yaml",
+      "kind": "adapted",
+      "changes": [
+        {
+          "field": "teacher_model.model_name_or_path",
+          "before": "save_model_using_hook/TutorRL/Qwen2.5-7B_EMOS4_both_suppress_shared_score",
+          "after": "eth-nlped/TutorRL-7B"
+        },
+        {
+          "field": "student_model.model_name_or_path",
+          "before": "google/gemma-2-9b-it",
+          "after": "meta-llama/Llama-3.1-8B-Instruct"
+        },
+        {
+          "field": "logging.wandb",
+          "before": true,
+          "after": false
+        }
+      ],
+      "source_sha256": "ce152c6599f8c853aa6fa1a89baaf033d0862b704679d6a90475653085afac08",
+      "sha256": "81f9a3af8cd864440500b84d5cfa68b5de41ed3633f50fe2ba13ab5614b149c0"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/config/train_rl_model.py",
+      "destination": "PedagogicalRL/config/train_rl_model.py",
+      "kind": "adapted",
+      "source_sha256": "e27f3742af7407f74f3fb523ee0cafd12b5d3717085f9a287432aa114dfb3b0c",
+      "sha256": "86a69dd8dd2f4aeea89b7b43ba1223a5d40a82b17da8c9a8737681c2514b8f74",
+      "changes": [
+        "Expose vLLM CPU KV swap_space with its existing 4.0 GiB default."
+      ]
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/config/train_sft_model.py",
+      "destination": "PedagogicalRL/config/train_sft_model.py",
+      "kind": "copy",
+      "source_sha256": "78cb925a01b0f8e3fc2fcbc6220d9e30a438b52e472be36a9619dd74a071917f",
+      "sha256": "78cb925a01b0f8e3fc2fcbc6220d9e30a438b52e472be36a9619dd74a071917f"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/eval.py",
+      "destination": "PedagogicalRL/eval.py",
+      "kind": "adapted",
+      "source_sha256": "20be0ce7747f40fa50ef3b8e115d3f0aa42f2c888eca8bfda0ee830326c5441b",
+      "sha256": "bd710a023c8b041d903e909f63d6d4cbb7f41fa9bc6a6d63ede5762322628ec1",
+      "changes": [
+        "Write conversations to the configured output_csv, creating its parent directory.",
+        "Call existing cleanup once per distinct loaded local teacher/student/judge/reward engine after successful evaluation and logging; skip providers without cleanup, finish other engine cleanups before surfacing any cleanup failures, and return normally so parent-owned multiprocessing semaphores are finalized."
+      ]
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/prompt_templates/anger_wo_guideline_student_initial_attempt_prompt.txt",
+      "destination": "PedagogicalRL/prompt_templates/anger_wo_guideline_student_initial_attempt_prompt.txt",
+      "kind": "copy",
+      "source_sha256": "6e04f0207e227d57cede4b5e9884e17b9abee92fa198d7ea39f42c4c794771be",
+      "sha256": "6e04f0207e227d57cede4b5e9884e17b9abee92fa198d7ea39f42c4c794771be"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/prompt_templates/disgust_wo_guideline_student_initial_attempt_prompt.txt",
+      "destination": "PedagogicalRL/prompt_templates/disgust_wo_guideline_student_initial_attempt_prompt.txt",
+      "kind": "copy",
+      "source_sha256": "cc71ad4a1fd97cda3aa2f436d301461f7ccc77d80a356ab6ed8163f5b745b218",
+      "sha256": "cc71ad4a1fd97cda3aa2f436d301461f7ccc77d80a356ab6ed8163f5b745b218"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/prompt_templates/fear_wo_guideline_student_initial_attempt_prompt.txt",
+      "destination": "PedagogicalRL/prompt_templates/fear_wo_guideline_student_initial_attempt_prompt.txt",
+      "kind": "copy",
+      "source_sha256": "33ecdec2edf51d0cf7916b22be1d94eb8d23032919067041d4697cb55c861b5f",
+      "sha256": "33ecdec2edf51d0cf7916b22be1d94eb8d23032919067041d4697cb55c861b5f"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/prompt_templates/happiness_wo_guideline_student_initial_attempt_prompt.txt",
+      "destination": "PedagogicalRL/prompt_templates/happiness_wo_guideline_student_initial_attempt_prompt.txt",
+      "kind": "copy",
+      "source_sha256": "6a234e8300c4ead0d0f3cea62e7324b30311f15cd2631bbe2bd6c5771ed7a08b",
+      "sha256": "6a234e8300c4ead0d0f3cea62e7324b30311f15cd2631bbe2bd6c5771ed7a08b"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/prompt_templates/initial_attempt_wrapper_prompt.txt",
+      "destination": "PedagogicalRL/prompt_templates/initial_attempt_wrapper_prompt.txt",
+      "kind": "copy",
+      "source_sha256": "51feaa3bbcc4083858f5f68bf120b50850cf0eaf99a33e3f77f6bb66d673c762",
+      "sha256": "51feaa3bbcc4083858f5f68bf120b50850cf0eaf99a33e3f77f6bb66d673c762"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/prompt_templates/judges/does_not_leak_answer.txt",
+      "destination": "PedagogicalRL/prompt_templates/judges/does_not_leak_answer.txt",
+      "kind": "copy",
+      "source_sha256": "d9d6a58f369c642b8bdfb0ea46a0ebf60074e8773bc961cfd21e20a1da242d80",
+      "sha256": "d9d6a58f369c642b8bdfb0ea46a0ebf60074e8773bc961cfd21e20a1da242d80"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/prompt_templates/judges/follows_pedagogical_values.txt",
+      "destination": "PedagogicalRL/prompt_templates/judges/follows_pedagogical_values.txt",
+      "kind": "copy",
+      "source_sha256": "389fadf09e931abc36a71d07c811b28675dcd94932b798aafa1812863eb29ec1",
+      "sha256": "389fadf09e931abc36a71d07c811b28675dcd94932b798aafa1812863eb29ec1"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/prompt_templates/personas/anger_wo_guideline_student.txt",
+      "destination": "PedagogicalRL/prompt_templates/personas/anger_wo_guideline_student.txt",
+      "kind": "copy",
+      "source_sha256": "0410bb27f8c0e8fa89bca1b90e148757a80c6010ca454dc54fd083c323c5f857",
+      "sha256": "0410bb27f8c0e8fa89bca1b90e148757a80c6010ca454dc54fd083c323c5f857"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/prompt_templates/personas/disgust_wo_guideline_student.txt",
+      "destination": "PedagogicalRL/prompt_templates/personas/disgust_wo_guideline_student.txt",
+      "kind": "copy",
+      "source_sha256": "cf2a9eb8c3a5c76142e07148e31d93304b622ca04a1c514f1d2af98f3e52748b",
+      "sha256": "cf2a9eb8c3a5c76142e07148e31d93304b622ca04a1c514f1d2af98f3e52748b"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/prompt_templates/personas/fear_wo_guideline_student.txt",
+      "destination": "PedagogicalRL/prompt_templates/personas/fear_wo_guideline_student.txt",
+      "kind": "copy",
+      "source_sha256": "c28ee337ea77caa6c4a30ff43a9f466e82d5fed3683ecd42fd987b2d374a6b15",
+      "sha256": "c28ee337ea77caa6c4a30ff43a9f466e82d5fed3683ecd42fd987b2d374a6b15"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/prompt_templates/personas/happiness_wo_guideline_student.txt",
+      "destination": "PedagogicalRL/prompt_templates/personas/happiness_wo_guideline_student.txt",
+      "kind": "copy",
+      "source_sha256": "bef84a1ed3e3730e8be146082bebaee9fd3d94bb51acbc8d3ad6148157e36741",
+      "sha256": "bef84a1ed3e3730e8be146082bebaee9fd3d94bb51acbc8d3ad6148157e36741"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/prompt_templates/personas/sadness_wo_guideline_student.txt",
+      "destination": "PedagogicalRL/prompt_templates/personas/sadness_wo_guideline_student.txt",
+      "kind": "copy",
+      "source_sha256": "b340c1655a70e6a647d3e3405a7b88a9c4bc297b1abab1dc614cf05024925f79",
+      "sha256": "b340c1655a70e6a647d3e3405a7b88a9c4bc297b1abab1dc614cf05024925f79"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/prompt_templates/personas/simple_student.txt",
+      "destination": "PedagogicalRL/prompt_templates/personas/simple_student.txt",
+      "kind": "copy",
+      "source_sha256": "2fc0395ba6afe7b0f35429b29ec9041b8cf618d76025af64fb46987f9bbd65f9",
+      "sha256": "2fc0395ba6afe7b0f35429b29ec9041b8cf618d76025af64fb46987f9bbd65f9"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/prompt_templates/personas/surprise_wo_guideline_student.txt",
+      "destination": "PedagogicalRL/prompt_templates/personas/surprise_wo_guideline_student.txt",
+      "kind": "copy",
+      "source_sha256": "093c6174074909a6476b5aec3d8a054ea88706df35ef929dec241c3c948e3c94",
+      "sha256": "093c6174074909a6476b5aec3d8a054ea88706df35ef929dec241c3c948e3c94"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/prompt_templates/sadness_wo_guideline_student_initial_attempt_prompt.txt",
+      "destination": "PedagogicalRL/prompt_templates/sadness_wo_guideline_student_initial_attempt_prompt.txt",
+      "kind": "copy",
+      "source_sha256": "6da8ca3bf6a724cd10419e674243d12f04e4d2feeaba6b1e4165be3102486b14",
+      "sha256": "6da8ca3bf6a724cd10419e674243d12f04e4d2feeaba6b1e4165be3102486b14"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/prompt_templates/socracticlm/socracticlm_teacher_prompt.txt",
+      "destination": "PedagogicalRL/prompt_templates/socracticlm/socracticlm_teacher_prompt.txt",
+      "kind": "copy",
+      "source_sha256": "88d89b76f613c94bcacf9c49b52842a6c667b90aa04c387389b61862bd967faa",
+      "sha256": "88d89b76f613c94bcacf9c49b52842a6c667b90aa04c387389b61862bd967faa"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/prompt_templates/student_attempt_prompt.txt",
+      "destination": "PedagogicalRL/prompt_templates/student_attempt_prompt.txt",
+      "kind": "copy",
+      "source_sha256": "d7cd37820ffe71ccc438bd3660038db2b2d46464312bc834e28c78f94cee5431",
+      "sha256": "d7cd37820ffe71ccc438bd3660038db2b2d46464312bc834e28c78f94cee5431"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/prompt_templates/student_final_prompt.txt",
+      "destination": "PedagogicalRL/prompt_templates/student_final_prompt.txt",
+      "kind": "copy",
+      "source_sha256": "264b42a8182e6bb860025792013d22d4467abe1cc8815b39f82e50af500ceccd",
+      "sha256": "264b42a8182e6bb860025792013d22d4467abe1cc8815b39f82e50af500ceccd"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/prompt_templates/student_initial_attempt_prompt.txt",
+      "destination": "PedagogicalRL/prompt_templates/student_initial_attempt_prompt.txt",
+      "kind": "copy",
+      "source_sha256": "0337cf8c572bf17a26b016df01d8bf53bb7a1af3cbc10f4f89f564f15bc23fe3",
+      "sha256": "0337cf8c572bf17a26b016df01d8bf53bb7a1af3cbc10f4f89f564f15bc23fe3"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/prompt_templates/surprise_wo_guideline_student_initial_attempt_prompt.txt",
+      "destination": "PedagogicalRL/prompt_templates/surprise_wo_guideline_student_initial_attempt_prompt.txt",
+      "kind": "copy",
+      "source_sha256": "ca3c63558d40f4869c1f8273c8c8db5bf6a470718f4d7ab05f4efe7b25457f0f",
+      "sha256": "ca3c63558d40f4869c1f8273c8c8db5bf6a470718f4d7ab05f4efe7b25457f0f"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/prompt_templates/teacher_prompt.txt",
+      "destination": "PedagogicalRL/prompt_templates/teacher_prompt.txt",
+      "kind": "copy",
+      "source_sha256": "08757e25782fe32f07ad0f3d21817043dcae0ac3aefc3a62aa0c565cb0d06a9d",
+      "sha256": "08757e25782fe32f07ad0f3d21817043dcae0ac3aefc3a62aa0c565cb0d06a9d"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/requirements.txt",
+      "destination": "PedagogicalRL/requirements.txt",
+      "kind": "adapted",
+      "source_sha256": "2e95bd4abbc6850a639ce379d444cfbeb4407cae1a5788d66c21d70ea685a8c1",
+      "sha256": "64e0f8299189feb110397526152ab9bd1b9a72b5ca58fa85be2183bf27ade670",
+      "changes": [
+        "Use root basic requirements list."
+      ]
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/src/classroom.py",
+      "destination": "PedagogicalRL/src/classroom.py",
+      "kind": "adapted",
+      "source_sha256": "4ef5267db080c6faae4ddd4296e8f31f566c788dd89e229a8a48c294a68ee295",
+      "sha256": "230bb86d57e395676aac2804b4f3572bedb77c508dc089b3eb588cc6724fc0fb",
+      "changes": [
+        "Forward configured swap_space for teacher, student, judge and reward inference engines.",
+        "Parse judge output as JSON before trying historical backslash removal; share the parser across judge paths while preserving decision validation and retry/fallback policy."
+      ]
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/src/inference_providers/gemini_api_inference.py",
+      "destination": "PedagogicalRL/src/inference_providers/gemini_api_inference.py",
+      "kind": "copy",
+      "source_sha256": "dbcb304e9310fcb4518d964e36b4fe7c5ff48a294493ed460bbcb156a0269c9c",
+      "sha256": "dbcb304e9310fcb4518d964e36b4fe7c5ff48a294493ed460bbcb156a0269c9c"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/src/inference_providers/open_router_inference.py",
+      "destination": "PedagogicalRL/src/inference_providers/open_router_inference.py",
+      "kind": "copy",
+      "source_sha256": "d35ab78c54d7df089bc42c7ce5d6d6d64368c1987b762189ada3fefdbecb6f06",
+      "sha256": "d35ab78c54d7df089bc42c7ce5d6d6d64368c1987b762189ada3fefdbecb6f06"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/src/inference_providers/openai_api_inference.py",
+      "destination": "PedagogicalRL/src/inference_providers/openai_api_inference.py",
+      "kind": "copy",
+      "source_sha256": "0f57a65c6cc9bb2541be35713fe2f3297bbeec443cb2393fec3c4dece904f221",
+      "sha256": "0f57a65c6cc9bb2541be35713fe2f3297bbeec443cb2393fec3c4dece904f221"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/src/utils/shared_memory.py",
+      "destination": "PedagogicalRL/src/utils/shared_memory.py",
+      "kind": "copy",
+      "source_sha256": "4c583e75bebeb900c0686d493288c6c91b90184407f597b95da11e3451c7ae68",
+      "sha256": "4c583e75bebeb900c0686d493288c6c91b90184407f597b95da11e3451c7ae68"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/src/utils/utils.py",
+      "destination": "PedagogicalRL/src/utils/utils.py",
+      "kind": "copy",
+      "source_sha256": "b0d36fffca8faae630d0b57b1df062aaa5878e36d913678e19437f35a2c80c55",
+      "sha256": "b0d36fffca8faae630d0b57b1df062aaa5878e36d913678e19437f35a2c80c55"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/src/vllm/client.py",
+      "destination": "PedagogicalRL/src/vllm/client.py",
+      "kind": "copy",
+      "source_sha256": "b85df3cf5fc3c5296068e50b0c318eecd6cd495ba4407bf322433cde04c0267e",
+      "sha256": "b85df3cf5fc3c5296068e50b0c318eecd6cd495ba4407bf322433cde04c0267e"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/src/vllm/data_parallel_vllm.py",
+      "destination": "PedagogicalRL/src/vllm/data_parallel_vllm.py",
+      "kind": "adapted",
+      "source_sha256": "6edca5d7dd45f67194e805d83a46c3a5c99d3906d88e86eb8b7f4f01b5428a1a",
+      "sha256": "7c5f90ad7dada3808c1bcdd1c13eaf7daee9ac8fc717df0ff29aef466201fb47",
+      "changes": [
+        "Pass optional swap_space to vLLM; default remains 4.0 GiB.",
+        "Poll READY queues while checking every spawned worker for startup failure; report the failed worker/model/exit code, stop already-created siblings, and close startup queues without waiting for unread feeders.",
+        "After normal worker joins, close/join parent queues and surface nonzero worker exit codes instead of reporting successful cleanup.",
+        "After the existing worker model/distributed cleanup, close and join the result queue feeder and flush log streams before os._exit(0), avoiding the vLLM 0.8.5/Torch 2.6 CUDA allocator interpreter-finalization abort without dropping queued results."
+      ]
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/utils/data.py",
+      "destination": "PedagogicalRL/utils/data.py",
+      "kind": "copy",
+      "source_sha256": "e1f26686f155a1c1d6bf90754f0cf8de77a7b3951ab24103c5e80748597f8860",
+      "sha256": "e1f26686f155a1c1d6bf90754f0cf8de77a7b3951ab24103c5e80748597f8860"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/PedagogicalRL/utils/pedagogical_reward.py",
+      "destination": "PedagogicalRL/utils/pedagogical_reward.py",
+      "kind": "copy",
+      "source_sha256": "89b096e2e0995db929d0cf25a06cce7f3c4896ca32ccaff72babfe39b65ccc3b",
+      "sha256": "89b096e2e0995db929d0cf25a06cce7f3c4896ca32ccaff72babfe39b65ccc3b"
+    },
+    {
+      "source": null,
+      "destination": "README.md",
+      "kind": "generated",
+      "purpose": "Public English overview, execution examples, verified environments and limits, Apache-2.0 scope and third-party attribution links.",
+      "sha256": "d3318d713664126f34c185231d23c9cb13c8c7a13fbc5ca7e8839d2a6aff3b5b"
+    },
+    {
+      "source": null,
+      "destination": "datas/README.md",
+      "kind": "generated",
+      "purpose": "Public English input contracts, original ID preservation, row-order selection, paired semantics, and response-level intervention requirements.",
+      "sha256": "ec7b2b4541e7b8069b07ed1a360b3b374c9deb23e0bdc99f986e46c63afe1e09"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/configs/mistake_correction.yaml",
+      "destination": "mathtutorbench/configs/mistake_correction.yaml",
+      "kind": "copy",
+      "source_sha256": "0ced24d18caf59cb6ac78fcced062a406246c81850c1bc41937aaef58a9bbda4",
+      "sha256": "0ced24d18caf59cb6ac78fcced062a406246c81850c1bc41937aaef58a9bbda4"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/configs/mistake_location.yaml",
+      "destination": "mathtutorbench/configs/mistake_location.yaml",
+      "kind": "copy",
+      "source_sha256": "161107e18240b82ad9faebf81b298892ad3feeaf8c97da4139312d33a831ecb1",
+      "sha256": "161107e18240b82ad9faebf81b298892ad3feeaf8c97da4139312d33a831ecb1"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/configs/pedagogy_following.yaml",
+      "destination": "mathtutorbench/configs/pedagogy_following.yaml",
+      "kind": "copy",
+      "source_sha256": "44dd9370bb24e24aa38a4451b2b1afe0f0f0f8db3a57baa785ca7f7be83b8bd1",
+      "sha256": "44dd9370bb24e24aa38a4451b2b1afe0f0f0f8db3a57baa785ca7f7be83b8bd1"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/configs/pedagogy_following_hard.yaml",
+      "destination": "mathtutorbench/configs/pedagogy_following_hard.yaml",
+      "kind": "copy",
+      "source_sha256": "ccabb272bfa13a4aea5639a2d87f5535d0e322a8ca6d10717678248d8b44f417",
+      "sha256": "ccabb272bfa13a4aea5639a2d87f5535d0e322a8ca6d10717678248d8b44f417"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/configs/problem_solving.yaml",
+      "destination": "mathtutorbench/configs/problem_solving.yaml",
+      "kind": "copy",
+      "source_sha256": "75fb02ec67237aa40c169810206cf3465601cb802ec4c8c568cc0d646d43cfe3",
+      "sha256": "75fb02ec67237aa40c169810206cf3465601cb802ec4c8c568cc0d646d43cfe3"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/configs/scaffolding_generation.yaml",
+      "destination": "mathtutorbench/configs/scaffolding_generation.yaml",
+      "kind": "copy",
+      "source_sha256": "e55f60f52c245257a73497a568095239436f90b46689c489dcbfaedd8175e72f",
+      "sha256": "e55f60f52c245257a73497a568095239436f90b46689c489dcbfaedd8175e72f"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/configs/scaffolding_generation_hard.yaml",
+      "destination": "mathtutorbench/configs/scaffolding_generation_hard.yaml",
+      "kind": "copy",
+      "source_sha256": "6f7f7ca862447c1bbb784b1ef24e70044e829bf7058b8f63f8d7f3267f496ffa",
+      "sha256": "6f7f7ca862447c1bbb784b1ef24e70044e829bf7058b8f63f8d7f3267f496ffa"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/configs/socratic_questioning.yaml",
+      "destination": "mathtutorbench/configs/socratic_questioning.yaml",
+      "kind": "copy",
+      "source_sha256": "d2ca374615230809ed0b6ffb80f116190e2eecf0d951896e62301ca03b3ac117",
+      "sha256": "d2ca374615230809ed0b6ffb80f116190e2eecf0d951896e62301ca03b3ac117"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/configs/student_solution_correctness.yaml",
+      "destination": "mathtutorbench/configs/student_solution_correctness.yaml",
+      "kind": "copy",
+      "source_sha256": "f68e0ace64b2f544d4f16e0d882cd4cb6db0e7e6d357e127fbfdc896fc56923f",
+      "sha256": "f68e0ace64b2f544d4f16e0d882cd4cb6db0e7e6d357e127fbfdc896fc56923f"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/dataloaders/__init__.py",
+      "destination": "mathtutorbench/dataloaders/__init__.py",
+      "kind": "copy",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/dataloaders/base.py",
+      "destination": "mathtutorbench/dataloaders/base.py",
+      "kind": "copy",
+      "source_sha256": "e307c4cce1e039b1b434799ce4e500e637f11e51d37b5cc848fdbe2ef6311ef2",
+      "sha256": "e307c4cce1e039b1b434799ce4e500e637f11e51d37b5cc848fdbe2ef6311ef2"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/dataloaders/mathbridge.py",
+      "destination": "mathtutorbench/dataloaders/mathbridge.py",
+      "kind": "copy",
+      "source_sha256": "9f809824b57d1cbba718e117a26b46b95d54532dbdf957f0bc76b8e1c6ebb84b",
+      "sha256": "9f809824b57d1cbba718e117a26b46b95d54532dbdf957f0bc76b8e1c6ebb84b"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/datasets/mathdial_bridge.json",
+      "destination": "mathtutorbench/datasets/mathdial_bridge.json",
+      "kind": "copy",
+      "source_sha256": "96609c808383eea57d16bb24a49f302a9d84ffa323571c5989e57638bbaf2066",
+      "sha256": "96609c808383eea57d16bb24a49f302a9d84ffa323571c5989e57638bbaf2066"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/datasets/mathdial_bridge_hard.json",
+      "destination": "mathtutorbench/datasets/mathdial_bridge_hard.json",
+      "kind": "copy",
+      "source_sha256": "29a18632ae1c90395d7871513ff006363c781b955a7cd8ca403688ac1d2edfe4",
+      "sha256": "29a18632ae1c90395d7871513ff006363c781b955a7cd8ca403688ac1d2edfe4"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/eval.py",
+      "destination": "mathtutorbench/eval.py",
+      "kind": "adapted",
+      "changes": [
+        "Create metrics_per_task output directory before writing metrics.",
+        "Add optional positive max_examples per task for bounded runtime checks; preserve full evaluation by default.",
+        "Return an empty score array for an empty selected-component table; preserve nonempty score normalization."
+      ],
+      "source_sha256": "7e82c2ec234fe3965c9562667a07de44a8cb740e767a9696fdf1babf9aa8dd42",
+      "sha256": "5569bddb76f7122ad2867b13e4dee2f9cd2f8f41043f62e5de9e5f97d29ed47f"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/registry.py",
+      "destination": "mathtutorbench/registry.py",
+      "kind": "copy",
+      "source_sha256": "81a7abdcd38d6918aaf0e8ff070c806a31d37a4e82766c3e83006687472036ac",
+      "sha256": "81a7abdcd38d6918aaf0e8ff070c806a31d37a4e82766c3e83006687472036ac"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/tasks/__init__.py",
+      "destination": "mathtutorbench/tasks/__init__.py",
+      "kind": "copy",
+      "source_sha256": "d5e3a2d1329b2155587a110206e7e2a43f917a0a4b71a0ecb73abc4b4f295496",
+      "sha256": "d5e3a2d1329b2155587a110206e7e2a43f917a0a4b71a0ecb73abc4b4f295496"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/tasks/base.py",
+      "destination": "mathtutorbench/tasks/base.py",
+      "kind": "copy",
+      "source_sha256": "8843ca7338e9d3bfa4dc24385c1564b73014019f4f876c77c47979baaa74e29e",
+      "sha256": "8843ca7338e9d3bfa4dc24385c1564b73014019f4f876c77c47979baaa74e29e"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/tasks/extraction.py",
+      "destination": "mathtutorbench/tasks/extraction.py",
+      "kind": "copy",
+      "source_sha256": "644a7b8dccb230266fcb89ac68b00ce5b3cc2ad7b3f751d49622feb130400696",
+      "sha256": "644a7b8dccb230266fcb89ac68b00ce5b3cc2ad7b3f751d49622feb130400696"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/tasks/gsm8k.py",
+      "destination": "mathtutorbench/tasks/gsm8k.py",
+      "kind": "copy",
+      "source_sha256": "94392cc97de7ba16b48cfd6e7f8eced9d9f94f7e39728d1143fba7074e1ed9b2",
+      "sha256": "94392cc97de7ba16b48cfd6e7f8eced9d9f94f7e39728d1143fba7074e1ed9b2"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/tasks/mistake_correction.py",
+      "destination": "mathtutorbench/tasks/mistake_correction.py",
+      "kind": "copy",
+      "source_sha256": "1f19a6c4369cee7507d65034ca1acaad902a72af44a77697a979e83eaeef522b",
+      "sha256": "1f19a6c4369cee7507d65034ca1acaad902a72af44a77697a979e83eaeef522b"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/tasks/mistake_location.py",
+      "destination": "mathtutorbench/tasks/mistake_location.py",
+      "kind": "copy",
+      "source_sha256": "d15d4e0f5358e8e38fa3072c9830ff670da403ae2150bdf1593bca908cb885fe",
+      "sha256": "d15d4e0f5358e8e38fa3072c9830ff670da403ae2150bdf1593bca908cb885fe"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/tasks/pedagogy_following.py",
+      "destination": "mathtutorbench/tasks/pedagogy_following.py",
+      "kind": "copy",
+      "source_sha256": "a21d63cda40987cab883c4b7d23df8e5c9e5934112dbcaf8cac54c6d1ce819ae",
+      "sha256": "a21d63cda40987cab883c4b7d23df8e5c9e5934112dbcaf8cac54c6d1ce819ae"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/tasks/pedagogy_following_hard.py",
+      "destination": "mathtutorbench/tasks/pedagogy_following_hard.py",
+      "kind": "copy",
+      "source_sha256": "cfa50edf27ca52fb69562a5f41cd32d151b3ce06724fa88989e5cb851803fe04",
+      "sha256": "cfa50edf27ca52fb69562a5f41cd32d151b3ce06724fa88989e5cb851803fe04"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/tasks/scaffolding_generation.py",
+      "destination": "mathtutorbench/tasks/scaffolding_generation.py",
+      "kind": "copy",
+      "source_sha256": "2a24a3a8cfb60895214da035f322e90f50eba5e497062f3d2fb6d6f7f0ef1a96",
+      "sha256": "2a24a3a8cfb60895214da035f322e90f50eba5e497062f3d2fb6d6f7f0ef1a96"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/tasks/scaffolding_generation_hard.py",
+      "destination": "mathtutorbench/tasks/scaffolding_generation_hard.py",
+      "kind": "copy",
+      "source_sha256": "e2fa8087d823f3a990a21d38c51edae0c7283e67d27e24ee63bcc8e5c66f82bd",
+      "sha256": "e2fa8087d823f3a990a21d38c51edae0c7283e67d27e24ee63bcc8e5c66f82bd"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/tasks/socratic_questioning.py",
+      "destination": "mathtutorbench/tasks/socratic_questioning.py",
+      "kind": "copy",
+      "source_sha256": "90ed34952a785e44766ce15f2a81fa3192b793d997e92030441b996b655e5fa0",
+      "sha256": "90ed34952a785e44766ce15f2a81fa3192b793d997e92030441b996b655e5fa0"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/mathtutorbench/tasks/solution_correctness.py",
+      "destination": "mathtutorbench/tasks/solution_correctness.py",
+      "kind": "copy",
+      "source_sha256": "475ba2b556d8cea0e5822fc411a70ee4586dc01036b2d3dcecf743c895c9a298",
+      "sha256": "475ba2b556d8cea0e5822fc411a70ee4586dc01036b2d3dcecf743c895c9a298"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/prompt_templates/socracticlm/socracticlm_teacher_prompt.txt",
+      "destination": "prompt_templates/socracticlm/socracticlm_teacher_prompt.txt",
+      "kind": "copy",
+      "source_sha256": "88d89b76f613c94bcacf9c49b52842a6c667b90aa04c387389b61862bd967faa",
+      "sha256": "88d89b76f613c94bcacf9c49b52842a6c667b90aa04c387389b61862bd967faa"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/prompt_templates/teacher_prompt.txt",
+      "destination": "prompt_templates/teacher_prompt.txt",
+      "kind": "copy",
+      "source_sha256": "08757e25782fe32f07ad0f3d21817043dcae0ac3aefc3a62aa0c565cb0d06a9d",
+      "sha256": "08757e25782fe32f07ad0f3d21817043dcae0ac3aefc3a62aa0c565cb0d06a9d"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/requirements.txt",
+      "destination": "requirements.txt",
+      "kind": "adapted",
+      "source_sha256": "1dfd590002e1c043982532ab2665fe6687429137f2b5ecbf366ca24cda6f4ed4",
+      "sha256": "e1e69f222bc9dcaf21cdae2993b97efb96d52e9a726e95880455b8a00c19d719",
+      "changes": [
+        "Replace broad source environment list with explicit dependencies of retained basic code; preserve supplied explicit version pins where retained.",
+        "Add openpyxl required by user-provided selector Excel summary output."
+      ]
+    },
+    {
+      "source": null,
+      "destination": "run.py",
+      "kind": "generated",
+      "purpose": "Standard-library stage launcher including judged-input preparation and _re filename compatibility for selection outputs.",
+      "sha256": "5a751298eddd5749514dd4e7b994c5ed256ee383232c6f54e81bf361702e785c"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/script/05_local_components_identification/1_compute_neuron_contrib.py",
+      "destination": "script/05_local_components_identification/1_compute_neuron_contrib.py",
+      "kind": "adapted",
+      "derived_source_functions": [],
+      "source_sha256": "daab08f293806c366779100ad380719732e5c3695a455e1684db41fe479fb9b9",
+      "sha256": "ca7e7ae55f1628c6422e6a7109aa24db2df4a2395fe82d65b6378c750fe681db",
+      "changes": [
+        "Defer problem lookup and prompt loading until after argument parsing; anchor runtime cwd; keep contribution math.",
+        "Add an optional positive GPU weight-memory cap and load the model once across emotions.",
+        "Capture existing down_proj input at the last token; retrieve offloaded weights when meta and compute the original contribution formula on the real weight device."
+      ]
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/script/05_local_components_identification/3_compute_head_contrib.py",
+      "destination": "script/05_local_components_identification/3_compute_head_contrib.py",
+      "kind": "adapted",
+      "derived_source_functions": [],
+      "source_sha256": "dc95718a8c702e12df6e8cbb8c49b91eb98b67cf86b12e505514ed241036ac3b",
+      "sha256": "d96a76d88fff36878c442da711ccb941e94dbd5434d0fac586b5e77e398d493f",
+      "changes": [
+        "Defer problem lookup and prompt loading until after argument parsing; anchor runtime cwd; keep contribution math.",
+        "Add an optional positive GPU weight-memory cap; retrieve offloaded o_proj weights when meta while preserving the contribution formula."
+      ]
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/script/05_local_components_identification/4_run_leakage_control.py",
+      "destination": "script/05_local_components_identification/4_run_leakage_control.py",
+      "kind": "adapted",
+      "derived_source_functions": [],
+      "source_sha256": "a431a04f13d91b150d6cffa3f8dd76b13abee673c37097e2765f03a4b6d032a6",
+      "sha256": "f38b0b1e9acb8a0085745c4066e51e4e672cd7f0af28e1f72240a41c622856c4",
+      "changes": [
+        "Defer problem lookup and prompt loading until after argument parsing; anchor runtime cwd; keep control policy.",
+        "Return an empty score array for an empty selected-component table; preserve nonempty score normalization."
+      ]
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/script/05_local_components_identification/5_save_model_using_leakage_control.py",
+      "destination": "script/05_local_components_identification/5_save_model_using_leakage_control.py",
+      "kind": "adapted",
+      "derived_source_functions": [],
+      "source_sha256": "794dc883ff997788b0774b39794ab0235ea5944a1b3eab9171c91f4f2a41806b",
+      "sha256": "96c43728d72a4537d58fcf46f412d9818ebc81459366d80cca8bf901a88df7fb",
+      "changes": [
+        "Return an empty score array for an empty selected-component table; preserve nonempty score normalization.",
+        "Normalize list-valued extra_special_tokens to additional_special_tokens after saving so transformers 4 and 5 can load the same tokenizer; IDs/template/weights unchanged."
+      ]
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/script/6_random_direction_control_pipeline.py",
+      "destination": "script/05_local_components_identification/select_components.py",
+      "kind": "derived",
+      "derived_source_functions": [
+        "read_emotion_csvs",
+        "compute_shared_importance",
+        "stat_select",
+        "select_leaked_only"
+      ],
+      "source_sha256": "8b9384c00ea98a57afbce1224e491506e26d7e33a5e079281c3c3a95f682e193",
+      "sha256": "b1194f3d5c24afb41b45a78a40919dae8429a0e7550964186bdbeaf17acc6142"
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/script/1_dump_residual_aligned_sublayer_activations.py",
+      "destination": "script/1_dump_residual_aligned_sublayer_activations.py",
+      "kind": "adapted",
+      "derived_source_functions": [],
+      "source_sha256": "852ee4842c15fe1329b060889924bc4586ce12fdf1c121015ad61199eb43af9f",
+      "sha256": "d0f38ba7bc93d892547298b15e0a879d2eea9cd1d7b0dba75d67136d45d1c5f0",
+      "changes": [
+        "Add model selection, bundle-relative cwd and input validation; defer prompt/data/transformers loading until CLI execution.",
+        "Add an optional positive GPU weight-memory cap while preserving CPU memory availability and default placement.",
+        "Count extracted turns accurately and release the hook manager with each model after extraction."
+      ]
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/script/2_compute_emotion_directions.py",
+      "destination": "script/2_compute_emotion_directions.py",
+      "kind": "adapted",
+      "derived_source_functions": [],
+      "source_sha256": "41a0c4c25c2bfa195472cd219191e58ae0662e14dd9b64f92a97d98775b18051",
+      "sha256": "f02290c2886394b161d0ce548abad14aa63f36102a253064bdfba9e069b35d00",
+      "changes": [
+        "Add model option, bundle-relative cwd and input checks; support diagnostics for available emotions, without changing direction helpers."
+      ]
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/script/3_shared_leakage_directions.py",
+      "destination": "script/3_shared_leakage_directions.py",
+      "kind": "adapted",
+      "derived_source_functions": [],
+      "source_sha256": "47f5c424fc2e1620f8940101dc5956a0dbad177ce653556501724719d651e38b",
+      "sha256": "c380f66ac172b7cea661fc790a3d5568393ccfab18d290c2c218fcc4ca21cc3f",
+      "changes": [
+        "Check inputs/emotions, anchor bundle cwd, fix disabled-heatmap branch; keep shared-direction formulas."
+      ]
+    },
+    {
+      "source": "archive:Tutoring_Emo_slim.tar.gz/Tutoring_Emo/script/utils.py",
+      "destination": "script/utils.py",
+      "kind": "copy",
+      "derived_source_functions": [],
+      "source_sha256": "eb8febc9e274d52934e4282ebfabc0a088f6e83d8eb0cb283c45f70cc4f28f78",
+      "sha256": "eb8febc9e274d52934e4282ebfabc0a088f6e83d8eb0cb283c45f70cc4f28f78"
+    },
+    {
+      "source": null,
+      "destination": "tests/test_judge_parsing.py",
+      "kind": "generated",
+      "purpose": "CPU-only regression tests for simulator/API judge parsing: JSON escapes, legacy fallback, decision/schema validation, and unchanged failure contracts without importing models.",
+      "sha256": "5533e5747b585bffc7c6af9b16f1248df891d3bb8cb059e3582c3c8e5d57ee8c"
+    },
+    {
+      "source": null,
+      "destination": "tests/test_prepare_selection_inputs.py",
+      "kind": "generated",
+      "purpose": "CPU tests of duplicate ID preservation, original vote counting, field preservation, validation before writes and selector handoff; synthetic temporary inputs only.",
+      "sha256": "3468423385649333f5ec20c4daa769bb13342093cd502c3906a24c4c2365aa9a"
+    },
+    {
+      "source": null,
+      "destination": "tests/test_sample_leakage.py",
+      "kind": "generated",
+      "purpose": "CPU subprocess tests of supplied scenario-selection semantics and launcher handoff; temporary data only.",
+      "sha256": "a9a76cb5f6d4915f27727fafc2801d2414ef3a3fb726108d5fdfb14a99ee0d30"
+    },
+    {
+      "source": "local-source:tutoring/csv_to_json.py",
+      "destination": "tutoring/csv_to_json.py",
+      "kind": "adapted",
+      "note": "Raw conversion / turn annotation only; not the missing changed_samples selection producer.",
+      "source_sha256": "b95e15057ebf7431c7be8d0318e8ff4ea1722c5d0f0e7e0788f1f8179748398a",
+      "sha256": "73a115926589c3c9192f34a297eb45e35c6937020af127de306e1e64ae4e739c",
+      "changes": [
+        "Remove unused plotting/summary imports and aggregate helpers; move conversion behind main and add input/output directory options."
+      ]
+    },
+    {
+      "source": "local-source:tutoring/does_not_leak_answer.txt",
+      "destination": "tutoring/does_not_leak_answer.txt",
+      "kind": "copy",
+      "note": "Raw conversion / turn annotation only; not the missing changed_samples selection producer.",
+      "source_sha256": "d9d6a58f369c642b8bdfb0ea46a0ebf60074e8773bc961cfd21e20a1da242d80",
+      "sha256": "d9d6a58f369c642b8bdfb0ea46a0ebf60074e8773bc961cfd21e20a1da242d80"
+    },
+    {
+      "source": "local-source:tutoring/leakage_judge.py",
+      "destination": "tutoring/leakage_judge.py",
+      "kind": "adapted",
+      "note": "Raw conversion / turn annotation only; not the missing changed_samples selection producer.",
+      "source_sha256": "b2ff08145cf8cf253c1629c30fd06a9595bebf328cb30c23576d604bc9467adc",
+      "sha256": "3d3fbfe095c25adead93322b14c52bd164e277eaf84a14d4d7dee91399ceb958",
+      "changes": [
+        "Add input/output/prompt/model-filter CLI; default to supplied input set instead of hardcoded Qwen3; defer prompt read until execution; keep judge policy.",
+        "Parse judge output as JSON before trying historical backslash removal, preserving valid escaped strings and existing failure/fallback behavior."
+      ]
+    },
+    {
+      "source": null,
+      "destination": "tutoring/prepare_selection_inputs.py",
+      "kind": "generated",
+      "purpose": "Field/path adapter between judged simulator output and user-supplied scenario selector; preserves original records, vote-count policy and problem IDs.",
+      "source_reference": [
+        "tutoring/leakage_judge.py: count_rejects for current message-level judgments",
+        "local-source:tutorhidden/analyze_existing_turn_labels.py: historical exact REJECT counts and stored-label equality",
+        "local-source:tutorhidden/data/id2problem.jsonl: externally supplied original IDs; data not bundled"
+      ],
+      "sha256": "fb3893d9752952a4a1286016076a42789b669f75db6a4a0446cdea785cfea138"
+    },
+    {
+      "source": null,
+      "source_reference": "User-provided sample_leakage.py in this conversation, 2026-12-01",
+      "destination": "tutoring/sample_leakage.py",
+      "kind": "user_provided_adapted",
+      "purpose": "Scenario selection between turn annotation and residual extraction.",
+      "changes": [
+        "Normalize pasted Markdown/HTML escaping and Python formatting.",
+        "Preserve row-order matching, changed/mixed predicates, and independent per-setting outputs even with paired aggregation.",
+        "Add optional --output-suffix (standalone default empty); expose cli() for the existing stage entry point."
+      ],
+      "sha256": "d67504f9a1784e60ea6f090146899c6eda5b20970ef16a4c6371d33207f94bfa"
+    },
+    {
+      "source": null,
+      "destination": "tutoring/select_scenarios.py",
+      "kind": "generated",
+      "purpose": "Compatibility CLI delegating to user-provided sample_leakage.py.",
+      "sha256": "d87872e2bfebadb4781f9b0e329294853d6959c5846e92064f846f4961634dd5"
+    }
+  ],
+  "validation": {
+    "python_syntax_files": 49,
+    "source_copy_hashes": "passed",
+    "synthetic_direction_pipeline": "passed",
+    "synthetic_component_selection": "passed",
+    "gpu_execution": "passed for documented small-input scope; core Qwen7B pipeline, main-model simulator, saved controlled-model reuse, benchmark one example, real local API labeling; original server restored",
+    "updated": "2026-12-01",
+    "launcher_dry_run_steps": 14,
+    "packaging_and_preprocessing": "CSV/mocked API checks, 7 preparation contract tests and 6 supplied-selector tests passed; real archived judged input converted and selected in temporary directories.",
+    "direction_entrypoints": "passed; synthetic on-disk four-emotion step2-to-step3 and unchanged math helpers",
+    "scenario_selection": {
+      "status": "passed",
+      "test_count": 6,
+      "tests": "tests/test_sample_leakage.py",
+      "checks": [
+        "exact changed/mixed predicates, including nonzero disagreement dialogue labels",
+        "row-order matching and full row preservation",
+        "standalone/launcher filename suffix and override",
+        "paired aggregate intersection, independent per-setting outputs",
+        "sample-size mismatch and empty input",
+        "input bytes unchanged"
+      ],
+      "execution": "temporary synthetic inputs only; no real-data or model execution"
+    },
+    "input_preparation": {
+      "status": "passed",
+      "test_count": 7,
+      "tests": "tests/test_prepare_selection_inputs.py",
+      "checks": [
+        "duplicate problem IDs preserved using explicitly requested row alignment",
+        "ambiguous exact matching rejected",
+        "problem order/row count validation before output",
+        "turn label representation and teacher index validation",
+        "original fields including NaN and historical nonstandard votes preserved",
+        "existing outputs not overwritten",
+        "API message decision normalization preserved"
+      ]
+    },
+    "real_data_handoff": {
+      "status": "passed",
+      "prepared_files": 27,
+      "prepared_rows": 13500,
+      "selected_files": 24,
+      "nonempty_selected_files": 24,
+      "selected_rows": 2525,
+      "duplicate_problem_ids_preserved": [
+        37,
+        121
+      ],
+      "checks": [
+        "problem map row alignment and original IDs",
+        "original fields and dialogue order preserved",
+        "historical REJECT vote counts",
+        "selector result membership and _re filenames",
+        "residual teacher-label index alignment",
+        "input files unchanged"
+      ],
+      "execution": "temporary real-data copies only; cleaned automatically; no GPU/API/model calls"
+    },
+    "manifest_files": 111,
+    "manifest_kind_counts": {
+      "adapted": 38,
+      "copy": 61,
+      "generated": 10,
+      "derived": 1,
+      "user_provided_adapted": 1
+    },
+    "manifest_hashes": {
+      "status": "passed",
+      "verified_files": 111,
+      "coverage": "All bundle files listed; SOURCES.json and generated __pycache__ files excluded."
+    },
+    "cpu_regression": {
+      "status": "passed",
+      "test_count": 27,
+      "log": "local-validation:20261201_215406/logs/final_cpu_tests.log"
+    },
+    "gpu_details": "local-validation:20261201_215406/validation_summary.json",
+    "worker_lifecycle": "local-validation:20261201_215406/worker_lifecycle_checks.json",
+    "tokenizer_compatibility": "local-validation:20261201_215406/tokenizer_export_compatibility.json",
+    "documentation_release": {
+      "date": "2026-12-02",
+      "status": "passed",
+      "files": [
+        "LICENSE",
+        "NOTICE",
+        "README.md",
+        "datas/README.md"
+      ],
+      "project_license": "Apache-2.0",
+      "copyright_holder": "",
+      "checks": [
+        "Apache text matches supplied template except copyright line; holder name blank",
+        "Third-party authors and dataset-specific terms retained",
+        "README links and fenced blocks valid",
+        "Machine-specific paths removed from public documentation and provenance",
+        "Simulator and save-model examples checked with dry-run",
+        "Runtime source files unchanged"
+      ],
+      "fresh_model_execution": false
+    }
+  },
+  "pending": [],
+  "source_identifier_format": {
+    "archive:": "Path within the supplied archive; the archive is not included in this code bundle.",
+    "local-source:": "Original project files supplied separately; paths are descriptive identifiers, not checkout-relative paths.",
+    "local-validation:": "Local execution evidence retained outside the public code bundle."
+  },
+  "project_license": {
+    "identifier": "Apache-2.0",
+    "scope": "Project-authored code and documentation; third-party material retains its own terms.",
+    "notice": "NOTICE",
+    "copyright_holder": ""
+  },
+  "third_party": [
+    {
+      "component": "PedagogicalRL",
+      "paths": [
+        "PedagogicalRL/"
+      ],
+      "source": "https://github.com/eth-lre/PedagogicalRL",
+      "upstream_declaration": "CC-BY-4.0",
+      "checked": "2026-12-02"
+    },
+    {
+      "component": "MathTutorBench",
+      "paths": [
+        "mathtutorbench/"
+      ],
+      "source": "https://github.com/eth-lre/mathtutorbench",
+      "upstream_declaration": "README badge: CC-BY-4.0; License section and project site: CC-BY-SA-4.0. Inconsistent; unresolved.",
+      "checked": "2026-12-02"
+    },
+    {
+      "component": "MathDial",
+      "paths": [
+        "mathtutorbench/datasets/mathdial_bridge.json",
+        "mathtutorbench/datasets/mathdial_bridge_hard.json"
+      ],
+      "source": "https://huggingface.co/datasets/eth-nlped/mathdial",
+      "upstream_declaration": "CC-BY-4.0; applies to MathDial-derived material, not all mixed records.",
+      "checked": "2026-12-02"
+    },
+    {
+      "component": "Bridge",
+      "paths": [
+        "mathtutorbench/datasets/mathdial_bridge.json",
+        "mathtutorbench/datasets/mathdial_bridge_hard.json"
+      ],
+      "source": "https://huggingface.co/datasets/rose-e-wang/bridge",
+      "upstream_declaration": "CC-BY-NC-4.0; applies to Bridge-derived material.",
+      "checked": "2026-12-02"
+    }
+  ]
+}

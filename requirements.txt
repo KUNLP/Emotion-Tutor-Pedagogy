@@ -1,0 +1,32 @@
+# Basic code dependencies. Original vLLM/Hydra/OmegaConf versions retained.
+# Install a PyTorch/CUDA build compatible with the target GPU environment.
+# This is a direct-dependency list, not a validated environment lockfile.
+torch
+vllm==0.8.3
+transformers
+huggingface_hub
+accelerate
+bitsandbytes
+numpy
+pandas
+openpyxl
+tqdm
+jinja2
+datasets
+hydra-core==1.3.2
+omegaconf==2.3.0
+pydantic
+PyYAML
+python-dotenv
+wandb
+openai
+google-generativeai
+requests
+multiprocess
+psutil
+nvidia-ml-py
+deepspeed
+math-verify
+sympy
+sacrebleu==2.5.1
+scikit-learn==1.6.1
